@@ -4,7 +4,7 @@
 /// No se deben colocar secretos aquí: todo lo que entra por dart-define
 /// queda embebido en el binario.
 /// URL pública del backend SafeCore (ASP.NET Core en Render).
-const kDefaultApiBaseUrl = 'https://backend-safecore.onrender.com';
+const kDefaultApiBaseUrl = 'https://new-backend-safecore.onrender.com';
 
 class AppConfig {
   const AppConfig({
