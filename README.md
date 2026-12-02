@@ -4,7 +4,7 @@
 [![Última versión](https://img.shields.io/github/v/release/PrimeCoreGroup/SafeCore-AppMovil?style=for-the-badge&label=versi%C3%B3n&color=10B981)](https://github.com/PrimeCoreGroup/SafeCore-AppMovil/releases/latest)
 
 App móvil de **SafeCore** (PrimeCore Group), conectada al backend real:
-**`https://backend-safecore.onrender.com`** (ASP.NET Core + MySQL en Aiven).
+**`https://new-backend-safecore.onrender.com`** (ASP.NET Core + MySQL en Aiven).
 
 Desde la app se puede:
 
@@ -64,7 +64,7 @@ Desde la app se puede:
 ```bash
 cd safecore_mobile
 flutter pub get
-flutter run          # se conecta a https://backend-safecore.onrender.com
+flutter run          # se conecta a https://new-backend-safecore.onrender.com
 ```
 
 Si no tienes un emulador conectado:

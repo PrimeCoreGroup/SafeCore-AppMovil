@@ -2,7 +2,7 @@
 
 **Fuente:** README del backend (ASP.NET Core).
 
-**URL base:** `https://backend-safecore.onrender.com`
+**URL base:** `https://new-backend-safecore.onrender.com`
 
 **Convenciones:**
 - JSON en `camelCase`.
