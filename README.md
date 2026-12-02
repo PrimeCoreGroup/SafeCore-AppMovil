@@ -1,4 +1,4 @@
-# SafeCore Mobile 2.0
+# SafeCore Mobile 3.0
 
 [![Descargar APK](https://img.shields.io/badge/Descargar-APK%20Android-0057FF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/PrimeCoreGroup/SafeCore-AppMovil/releases/latest/download/App-SafeCore.apk)
 [![Última versión](https://img.shields.io/github/v/release/PrimeCoreGroup/SafeCore-AppMovil?style=for-the-badge&label=versi%C3%B3n&color=10B981)](https://github.com/PrimeCoreGroup/SafeCore-AppMovil/releases/latest)

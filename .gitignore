@@ -9,13 +9,10 @@ build/
 coverage/
 *.iml
 .idea/
-.vscode/*
 !.vscode/launch.json
 .DS_Store
 
 # Entorno y secretos
-.env
-.env.*
 !.env.example
 **/google-services.json
 **/GoogleService-Info.plist
@@ -42,3 +39,5 @@ ios/.symlinks/
 *.apk
 *.aab
 apk_dispositivo/
+config.bat
+node_modules
