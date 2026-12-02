@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Los sonidos de alerta solo se referencian por nombre desde los canales de
+     notificación y desde FCM; se conservan aunque se active la reducción de recursos. -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@raw/alarma_sismo,@raw/alarma_fuego_gas" />
